@@ -222,7 +222,7 @@ public final class YAMLObfuscator extends Obfuscator {
         private final StringBuilder propertyPathsRepresentation;
 
         private CaseSensitivity defaultCaseSensitivity;
-        private Set<ValueType> defaultValueTypes;
+        private final Set<ValueType> defaultValueTypes;
 
         private int maxDocumentSize;
         private String malformedYAMLWarning;
